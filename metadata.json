@@ -1,0 +1,6 @@
+{
+  "name": "NalaChef",
+  "description": "Interactive landing page and culinary experience companion for NalaChef - the AI-powered smart kitchen app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
